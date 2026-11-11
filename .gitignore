@@ -1,0 +1,7 @@
+build*/
+*.exe
+*.obj
+*.o
+*.a
+*.zip
+.DS_Store

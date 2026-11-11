@@ -1,0 +1,86 @@
+{
+  "kind": "lightweight work-in-progress source; JUCE fetched separately",
+  "original_archive": "EmberEQ-source-WIP-2026-11-11.zip",
+  "files": [
+    {
+      "path": "EmberEQ/.gitignore",
+      "bytes": 44,
+      "sha256": "54f295906a0e39a0f4977fc9b3f32481ae3b5cb63dd88b8f7030e8ae559090d7"
+    },
+    {
+      "path": "EmberEQ/CMakeLists.txt",
+      "bytes": 2146,
+      "sha256": "4a74ff3634408ae7449201a24000fad7efbdb79ffa498164ddb72e2d02a63551"
+    },
+    {
+      "path": "EmberEQ/CODEX_HANDOFF_JA.md",
+      "bytes": 1038,
+      "sha256": "38a081b41f4ae7262f17e340b84b288fba01caf9876096e3a1c15f4eb3abdf47"
+    },
+    {
+      "path": "EmberEQ/LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "EmberEQ/README_JA.md",
+      "bytes": 4258,
+      "sha256": "d9ae2d7daf07790be855f99a8fff72cb788b47f2c516239d15e68eb78c5e2e3d"
+    },
+    {
+      "path": "EmberEQ/Source/DSP/EmberDSP.h",
+      "bytes": 9517,
+      "sha256": "138c846704c862d2020b548a524d8e608031f181ac5549192dc87bf129ab75ac"
+    },
+    {
+      "path": "EmberEQ/Source/PluginEditor.cpp",
+      "bytes": 30560,
+      "sha256": "73a6152de00c0a5bd410075d9160be347715275b4dddde4607986fabdc199d05"
+    },
+    {
+      "path": "EmberEQ/Source/PluginEditor.h",
+      "bytes": 1972,
+      "sha256": "1dea590313730f40884db846f3f82b4082fd49a6e0b749a2c773453a863c898d"
+    },
+    {
+      "path": "EmberEQ/Source/PluginProcessor.cpp",
+      "bytes": 12235,
+      "sha256": "b0c171382bae1c3dda6159f72793563e769215e0c41688e48b047986847c73d0"
+    },
+    {
+      "path": "EmberEQ/Source/PluginProcessor.h",
+      "bytes": 2830,
+      "sha256": "07535126afe0c98af05076d08ea79ad2b51067eae3b945c74906d6ef60046209"
+    },
+    {
+      "path": "EmberEQ/THIRD_PARTY_NOTICES.md",
+      "bytes": 1119,
+      "sha256": "abbf56edd03ae1d484f9ffb0e95b31ea5d433519735f9a853b0abe46a90ecf86"
+    },
+    {
+      "path": "EmberEQ/Tests/DSPTests.cpp",
+      "bytes": 7075,
+      "sha256": "2102e1eb48c91b421ffe298fe70ca51bbaf72dac93f838b1d5e6c25e2d363627"
+    },
+    {
+      "path": "EmberEQ/Tests/ProcessorTests.cpp",
+      "bytes": 9292,
+      "sha256": "353a47925d0b9f2d7f7f68335fee493f7e07acc9dfb91f0a9b5ebf45c662817f"
+    },
+    {
+      "path": "EmberEQ/Tests/VST3Smoke.cpp",
+      "bytes": 12522,
+      "sha256": "2332bfbb949d47159e4de1f11e9d677a7d5d6a9c510489ac9995542731723454"
+    },
+    {
+      "path": "EmberEQ/cmake/EmberCrossBuild.cmake",
+      "bytes": 3153,
+      "sha256": "245e26086c6bc2f9564c957eda56354c25287c02b4c8519eb3655e4b1be2b01e"
+    },
+    {
+      "path": "EmberEQ/cmake/toolchain-mingw.cmake",
+      "bytes": 732,
+      "sha256": "e6cd9373abbe0536b00c0368ab0ea39d567a6dce5265aa7febdc0ffe8f6a9f9b"
+    }
+  ]
+}
