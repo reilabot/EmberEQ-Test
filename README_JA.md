@@ -78,3 +78,11 @@ Linux→Windowsのクロスビルド設定も残していますが、`cmake/tool
 このスナップショットの独自ソースはGPL-3.0-onlyとして提供します。
 JUCEおよびJUCE内のVST3 SDKはGPLv3の選択肢を利用します。軽量版ではこれらの依存ソースを除外し、取得先をビルド設定に固定しています。
 依存ライブラリーの詳細は`THIRD_PARTY_NOTICES.md`と各ソースの表示を参照してください。
+
+## 出典表示
+
+Ember EQ のソースコードや改変版を再配布する際は、同梱の文書またはクレジットに、次の出典表示を残してください。
+
+**Ember EQ — https://github.com/reilabot/EmberEQ-Test**
+
+また、Ember EQ を複製・利用・改変したことを記事や制作事例などで紹介する際も、同じ URL の記載をお願いします。
